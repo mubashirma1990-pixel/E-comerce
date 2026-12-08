@@ -1,0 +1,308 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ShopEase | Contact Us</title>
+
+    <link rel="stylesheet" href="contact.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header class="navbar">
+
+        <a href="../home/home.html" class="logo">
+            Shop<span>Ease.</span>
+        </a>
+
+        <nav id="navLinks">
+
+            <ul class="nav-links">
+
+                <li><a href="../home/home.html">Home</a></li>
+
+                <li><a href="../categories/categories.html">Categories</a></li>
+
+                <li><a href="../products/products.html">Products</a></li>
+
+                <li><a href="../features/features.html">Features</a></li>
+
+                <li><a href="../about/about.html">About</a></li>
+
+                <li><a href="contact.html" class="active">Contact</a></li>
+
+            </ul>
+
+        </nav>
+
+        <button class="menu-btn" id="menuBtn"
+        aria-label="Toggle navigation"
+        aria-expanded="false">☰</button>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <p class="tagline">WE ARE HERE TO HELP</p>
+
+            <h1>Get In <span>Touch With Us.</span></h1>
+
+            <p>
+                Have a question about your order or our products?
+                Our friendly support team is ready to help you.
+                Send us a message anytime.
+            </p>
+
+            <a href="#contact-section" class="btn">
+                Contact Us →
+            </a>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img
+            src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=900"
+            alt="Customer support team">
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT INFORMATION -->
+
+    <section class="contact-info">
+
+        <div class="info-card">
+            <div class="info-icon">📍</div>
+            <h3>Our Location</h3>
+            <p>Islamabad, Pakistan</p>
+        </div>
+
+        <div class="info-card">
+            <div class="info-icon">📞</div>
+            <h3>Call Us</h3>
+            <p>+92 300 1234567</p>
+        </div>
+
+        <div class="info-card">
+            <div class="info-icon">✉️</div>
+            <h3>Email Us</h3>
+            <p>support@shopease.com</p>
+        </div>
+
+        <div class="info-card">
+            <div class="info-icon">🕒</div>
+            <h3>Working Hours</h3>
+            <p>Monday - Saturday</p>
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT FORM -->
+
+    <section class="contact-section" id="contact-section">
+
+        <div class="contact-left">
+
+            <p class="tagline">CONTACT OUR TEAM</p>
+
+            <h2>Let's Start A Conversation</h2>
+
+            <p>
+                We would love to hear from you.
+                Fill out the form and share your questions,
+                feedback or suggestions.
+            </p>
+
+            <div class="contact-detail">
+                <span>📧</span>
+                <div>
+                    <h4>Email Support</h4>
+                    <p>support@shopease.com</p>
+                </div>
+            </div>
+
+            <div class="contact-detail">
+                <span>📱</span>
+                <div>
+                    <h4>Phone Support</h4>
+                    <p>+92 300 1234567</p>
+                </div>
+            </div>
+
+            <div class="contact-detail">
+                <span>📍</span>
+                <div>
+                    <h4>Address</h4>
+                    <p>Islamabad, Pakistan</p>
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- CONTACT FORM -->
+
+        <div class="form-container">
+
+            <h2>Send Us A Message</h2>
+
+            <form id="contactForm">
+
+                <div class="input-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name"
+                    placeholder="Enter your full name" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email"
+                    placeholder="Enter your email" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone"
+                    placeholder="Enter your phone number" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="subject">Subject</label>
+
+                    <select id="subject" required>
+                        <option value="">Select Subject</option>
+                        <option value="Order Inquiry">Order Inquiry</option>
+                        <option value="Product Information">Product Information</option>
+                        <option value="Payment Issue">Payment Issue</option>
+                        <option value="Return Request">Return Request</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label for="message">Your Message</label>
+                    <textarea id="message" rows="5"
+                    placeholder="Write your message here..."
+                    required></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    Send Message →
+                </button>
+
+                <p id="formMessage" role="status"
+                aria-live="polite"></p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- FAQ SECTION -->
+
+    <section class="faq-section">
+
+        <div class="section-heading">
+
+            <p>NEED HELP?</p>
+
+            <h2>Frequently Asked Questions</h2>
+
+        </div>
+
+        <div class="faq-container">
+
+            <details>
+                <summary>How can I track my order?</summary>
+                <p>
+                    Contact our support team with your
+                    order number to ask about delivery status.
+                </p>
+            </details>
+
+            <details>
+                <summary>What payment methods do you accept?</summary>
+                <p>
+                    Available payment methods will be
+                    shown during checkout.
+                </p>
+            </details>
+
+            <details>
+                <summary>Can I return a product?</summary>
+                <p>
+                    Yes, returns are subject to our
+                    store's return policy.
+                </p>
+            </details>
+
+            <details>
+                <summary>How can I contact customer support?</summary>
+                <p>
+                    You can contact us through email,
+                    phone or the contact form above.
+                </p>
+            </details>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="footer-content">
+
+            <div>
+                <h2 class="footer-logo">Shop<span>Ease.</span></h2>
+                <p>Your trusted destination for online shopping.</p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <a href="../home/home.html">Home</a>
+                <a href="../features/features.html">Features</a>
+                <a href="../products/products.html">Products</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div>
+                <h3>Contact Information</h3>
+                <p>Email: support@shopease.com</p>
+                <p>Phone: +92 300 1234567</p>
+                <p>Islamabad, Pakistan</p>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            © 2026 ShopEase. All Rights Reserved.
+        </div>
+
+    </footer>
+
+
+    <script src="contact.js"></script>
+
+</body>
+</html>

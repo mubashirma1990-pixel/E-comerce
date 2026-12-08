@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ShopEase | Shopping Cart</title>
+
+    <link rel="stylesheet" href="cart.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="cart-header">
+   
+
+    <a href="../home.html" class="logo">
+        Shop<span>Ease.</span>
+    </a>
+
+    <a href="../home.html" class="back-btn">
+        ← Continue Shopping
+    </a>
+
+
+
+    </header>
+
+    <main class="cart-container">
+
+        <div class="cart-title">
+            <h1>Shopping Cart</h1>
+            <p>Manage your selected products</p>
+        </div>
+
+        <div class="cart-layout">
+
+            <section class="cart-items-section">
+
+                <div class="cart-heading">
+                    <h2>Your Products</h2>
+                    <span id="itemCount">0 Items</span>
+                </div>
+
+                <div id="cartItems"></div>
+
+                <div class="empty-cart" id="emptyCart">
+                    <div class="empty-icon">🛒</div>
+                    <h2>Your Cart is Empty!</h2>
+                    <p>You haven't added any products yet.</p>
+                    <a href="home.html" class="shop-btn">
+                        Start Shopping
+                    </a>
+                </div>
+
+            </section>
+
+            <aside class="summary-card">
+
+                <h2>Order Summary</h2>
+
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span id="subtotal">Rs. 0</span>
+                </div>
+
+                <div class="summary-row">
+                    <span>Delivery</span>
+                    <span id="delivery">Rs. 0</span>
+                </div>
+
+                <div class="summary-row total">
+                    <strong>Total</strong>
+                    <strong id="grandTotal">Rs. 0</strong>
+                </div>
+
+                <button id="checkoutBtn" class="checkout-btn">
+                    Proceed to Checkout →
+                </button>
+
+                <button id="clearCart" class="clear-btn">
+                    Clear Entire Cart
+                </button>
+
+                <p class="secure-text">🔒 Secure Shopping Experience</p>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+    <footer>
+        © 2026 ShopEase. All Rights Reserved.
+    </footer>
+
+    <script src="cart.js"></script>
+
+</body>
+</html>

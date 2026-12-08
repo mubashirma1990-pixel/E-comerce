@@ -1,0 +1,200 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase | Products</title>
+    <link rel="stylesheet" href="products.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <a href="../home/home.html" class="logo">Shop<span>Ease.</span></a>
+
+        <nav id="navLinks">
+            <ul class="nav-links">
+                <li><a href="../home/home.html">Home</a></li>
+                <li><a href="../categories/categories.html">Categories</a></li>
+                <li><a href="products.html" class="active">Products</a></li>
+                <li><a href="../features/features.html">Features</a></li>
+                <li><a href="../about/about.html">About</a></li>
+                <li><a href="../contact/contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="nav-actions">
+            <button class="cart-btn" id="cartBtn">
+                🛒 Cart (<span id="cartCount">0</span>)
+            </button>
+            <button class="menu-btn" id="menuBtn">☰</button>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="products-hero">
+        <div>
+            <span class="tag">OUR COLLECTION</span>
+            <h1>Discover Amazing <span>Products</span></h1>
+            <p>Find your favorite products at the best prices. Quality, style and value in one place.</p>
+            <a href="#productSection" class="hero-btn">Explore Products</a>
+        </div>
+    </section>
+
+    <!-- PRODUCTS SECTION -->
+    <main class="products-section" id="productSection">
+
+        <div class="section-heading">
+            <span class="tag">SHOP WITH US</span>
+            <h2>Our Latest Products</h2>
+            <p>Explore our collection and find something you love.</p>
+        </div>
+
+        <!-- SEARCH AND SORT -->
+        <div class="toolbar">
+            <input type="text" id="searchInput" placeholder="Search products...">
+
+            <select id="sortSelect">
+                <option value="default">Sort By: Default</option>
+                <option value="low">Price: Low to High</option>
+                <option value="high">Price: High to Low</option>
+                <option value="name">Name: A to Z</option>
+            </select>
+        </div>
+
+        <!-- FILTER BUTTONS -->
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-category="all">All Products</button>
+            <button class="filter-btn" data-category="fashion">Fashion</button>
+            <button class="filter-btn" data-category="electronics">Electronics</button>
+            <button class="filter-btn" data-category="accessories">Accessories</button>
+        </div>
+
+        <!-- PRODUCT CARDS -->
+        <div class="product-grid" id="productGrid">
+
+            <article class="product-card" data-category="fashion" data-price="2500" data-name="Casual Shirt">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=600" alt="Casual Shirt">
+                    <span class="product-label">Popular</span>
+                </div>
+                <div class="product-info">
+                    <span class="category">Fashion</span>
+                    <h3>Casual Shirt</h3>
+                    <p class="price">Rs. 2,500</p>
+                    <button class="add-cart">Add to Cart</button>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="electronics" data-price="8500" data-name="Wireless Headphones">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600" alt="Wireless Headphones">
+                </div>
+                <div class="product-info">
+                    <span class="category">Electronics</span>
+                    <h3>Wireless Headphones</h3>
+                    <p class="price">Rs. 8,500</p>
+                    <button class="add-cart">Add to Cart</button>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="accessories" data-price="1800" data-name="Classic Watch">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600" alt="Classic Watch">
+                    <span class="product-label">New</span>
+                </div>
+                <div class="product-info">
+                    <span class="category">Accessories</span>
+                    <h3>Classic Watch</h3>
+                    <p class="price">Rs. 1,800</p>
+                    <button class="add-cart">Add to Cart</button>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="fashion" data-price="3200" data-name="Denim Jacket">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600" alt="Denim Jacket">
+                </div>
+                <div class="product-info">
+                    <span class="category">Fashion</span>
+                    <h3>Denim Jacket</h3>
+                    <p class="price">Rs. 3,200</p>
+                    <button class="add-cart">Add to Cart</button>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="electronics" data-price="4500" data-name="Smart Speaker">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=600" alt="Smart Speaker">
+                </div>
+                <div class="product-info">
+                    <span class="category">Electronics</span>
+                    <h3>Smart Speaker</h3>
+                    <p class="price">Rs. 4,500</p>
+                    <button class="add-cart">Add to Cart</button>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="accessories" data-price="1200" data-name="Sunglasses">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=600" alt="Sunglasses">
+                </div>
+                <div class="product-info">
+                    <span class="category">Accessories</span>
+                    <h3>Stylish Sunglasses</h3>
+                    <p class="price">Rs. 1,200</p>
+                    <button class="add-cart">Add to Cart</button>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="fashion" data-price="2800" data-name="Sneakers">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600" alt="Sneakers">
+                </div>
+                <div class="product-info">
+                    <span class="category">Fashion</span>
+                    <h3>Sport Sneakers</h3>
+                    <p class="price">Rs. 2,800</p>
+                    <button class="add-cart">Add to Cart</button>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="electronics" data-price="6500" data-name="Digital Camera">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=600" alt="Digital Camera">
+                </div>
+                <div class="product-info">
+                    <span class="category">Electronics</span>
+                    <h3>Digital Camera</h3>
+                    <p class="price">Rs. 6,500</p>
+                    <button class="add-cart">Add to Cart</button>
+                </div>
+            </article>
+
+        </div>
+
+        <p id="noResults">No products found. Try another search.</p>
+
+    </main>
+
+    <!-- CART MESSAGE -->
+    <div class="cart-message" id="cartMessage">
+        Product added to cart!
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <a href="../home/home.html" class="logo">Shop<span>Ease.</span></a>
+        <p>Your favorite shopping destination.</p>
+        <div class="footer-links">
+            <a href="../home/home.html">Home</a>
+            <a href="../about/about.html">About</a>
+            <a href="../contact/contact.html">Contact</a>
+        </div>
+        <p class="copyright">© 2026 ShopEase. All Rights Reserved.</p>
+    </footer>
+
+    <script src="products.js"></script>
+</body>
+</html>

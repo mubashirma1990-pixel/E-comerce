@@ -1,0 +1,184 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase | Categories</title>
+    <link rel="stylesheet" href="categories.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <a href="../home/home.html" class="logo">Shop<span>Ease.</span></a>
+
+        <nav id="navLinks">
+            <ul class="nav-links">
+                <li><a href="../home/home.html">Home</a></li>
+                <li><a href="categories.html" class="active">Categories</a></li>
+                <li><a href="../products/products.html">Products</a></li>
+                <li><a href="../features/features.html">Features</a></li>
+                <li><a href="../about/about.html">About</a></li>
+                <li><a href="../contact/contact.html">Contact</a></li>
+                <li><a href="../cart/cart.html">Cart 🛒</a></li>
+            </ul>
+        </nav>
+
+        <div class="nav-actions">
+            <button class="cart-btn" id="cartBtn">
+                🛒 Cart (<span id="cartCount">0</span>)
+            </button>
+            <button class="menu-btn" id="menuBtn">☰</button>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="category-hero">
+        <div class="hero-content">
+            <span class="tag">EXPLORE OUR COLLECTION</span>
+            <h1>Explore Our <span>Categories</span></h1>
+            <p>Discover a world of amazing products. Find everything you need in one place.</p>
+            <a href="#categoriesSection" class="hero-btn">Explore Categories</a>
+        </div>
+    </section>
+
+    <!-- CATEGORY SECTION -->
+    <main class="categories-section" id="categoriesSection">
+
+        <div class="section-heading">
+            <span class="tag">SHOP BY CATEGORY</span>
+            <h2>Find What You Love</h2>
+            <p>Choose your favorite category and explore our collection.</p>
+        </div>
+
+        <!-- SEARCH -->
+        <div class="category-search">
+            <input
+                type="text"
+                id="categorySearch"
+                placeholder="Search categories..."
+                aria-label="Search categories"
+            >
+        </div>
+
+        <!-- FILTER BUTTONS -->
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="fashion">Fashion</button>
+            <button class="filter-btn" data-filter="electronics">Electronics</button>
+            <button class="filter-btn" data-filter="accessories">Accessories</button>
+            <button class="filter-btn" data-filter="lifestyle">Lifestyle</button>
+        </div>
+
+        <!-- CATEGORY CARDS -->
+        <div class="category-grid" id="categoryGrid">
+
+            <article class="category-card" data-category="fashion" data-name="Fashion">
+                <div class="category-image">
+                    <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=700" alt="Fashion collection">
+                </div>
+                <div class="category-info">
+                    <span class="category-number">01</span>
+                    <h3>Fashion</h3>
+                    <p>Discover stylish clothing and the latest trends.</p>
+                    <a href="../products/products.html?category=fashion" class="category-link">Explore Collection →</a>
+                </div>
+            </article>
+
+            <article class="category-card" data-category="electronics" data-name="Electronics">
+                <div class="category-image">
+                    <img src="https://images.unsplash.com/photo-1498049794561-7780e7231661?w=700" alt="Electronics collection">
+                </div>
+                <div class="category-info">
+                    <span class="category-number">02</span>
+                    <h3>Electronics</h3>
+                    <p>Explore modern gadgets and smart technology.</p>
+                    <a href="../products/products.html?category=electronics" class="category-link">Explore Collection →</a>
+                </div>
+            </article>
+
+            <article class="category-card" data-category="accessories" data-name="Accessories">
+                <div class="category-image">
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=700" alt="Accessories collection">
+                </div>
+                <div class="category-info">
+                    <span class="category-number">03</span>
+                    <h3>Accessories</h3>
+                    <p>Complete your look with beautiful accessories.</p>
+                    <a href="../products/products.html?category=accessories" class="category-link">Explore Collection →</a>
+                </div>
+            </article>
+
+            <article class="category-card" data-category="lifestyle" data-name="Home and Living">
+                <div class="category-image">
+                    <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=700" alt="Home and living">
+                </div>
+                <div class="category-info">
+                    <span class="category-number">04</span>
+                    <h3>Home & Living</h3>
+                    <p>Make your home beautiful and comfortable.</p>
+                    <a href="../products/products.html" class="category-link">Explore Collection →</a>
+                </div>
+            </article>
+
+            <article class="category-card" data-category="lifestyle" data-name="Beauty and Care">
+                <div class="category-image">
+                    <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=700" alt="Beauty and care">
+                </div>
+                <div class="category-info">
+                    <span class="category-number">05</span>
+                    <h3>Beauty & Care</h3>
+                    <p>Explore products for your everyday care routine.</p>
+                    <a href="../products/products.html" class="category-link">Explore Collection →</a>
+                </div>
+            </article>
+
+            <article class="category-card" data-category="lifestyle" data-name="Sports and Fitness">
+                <div class="category-image">
+                    <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=700" alt="Sports and fitness">
+                </div>
+                <div class="category-info">
+                    <span class="category-number">06</span>
+                    <h3>Sports & Fitness</h3>
+                    <p>Find useful equipment for your active lifestyle.</p>
+                    <a href="../products/products.html" class="category-link">Explore Collection →</a>
+                </div>
+            </article>
+
+        </div>
+
+        <p class="no-results" id="noResults">
+            No categories found. Try another search.
+        </p>
+
+    </main>
+
+    <!-- PROMO SECTION -->
+    <section class="promo-section">
+        <div>
+            <span class="tag">SHOP SMARTER</span>
+            <h2>Everything You Need, All in One Place.</h2>
+            <p>Explore our products and enjoy a simple shopping experience.</p>
+            <a href="../products/products.html" class="hero-btn">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <a href="../home/home.html" class="logo">Shop<span>Ease.</span></a>
+        <p>Your favorite shopping destination.</p>
+
+        <div class="footer-links">
+            <a href="../home/home.html">Home</a>
+            <a href="../products/products.html">Products</a>
+            <a href="../about/about.html">About</a>
+            <a href="../contact/contact.html">Contact</a>
+        </div>
+
+        <p class="copyright">© 2026 ShopEase. All Rights Reserved.</p>
+    </footer>
+
+    <script src="categories.js"></script>
+</body>
+</html>
